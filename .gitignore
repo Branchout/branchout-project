@@ -1,2 +1,12 @@
 # Ignore all nested projects under group dirs
 */*
+
+# ~/.gitignore_global ignores all of .claude; re-include what belongs to this root:
+# plugin enablement and the review skill the PR review bot dispatches.
+!/.claude/
+/.claude/*
+!/.claude/settings.json
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/review-branchout-pr/
+!/.claude/skills/review-branchout-pr/**
